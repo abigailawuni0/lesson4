@@ -1,0 +1,11 @@
+#button, #image{
+    text-align: center;
+}
+
+.image{
+    width: 800px;  
+}
+
+#image{
+    display: none;
+}
